@@ -1,11 +1,11 @@
 {
  "source": "Saido exchange, Duhok market (saidoco.com/m)",
  "board": {
-  "date": "2026-12-13",
-  "time": "12:09 pm",
+  "date": "2026-12-14",
+  "time": "11:58 am",
   "usd": {
-   "sell": 1686,
-   "buy": 1676
+   "sell": 1689,
+   "buy": 1679
   },
   "eur": {
    "sell": 1815,
@@ -192,6 +192,11 @@
    "date": "2026-12-13",
    "buy": 1676,
    "sell": 1686
+  },
+  {
+   "date": "2026-12-14",
+   "buy": 1679,
+   "sell": 1689
   }
  ]
 }
